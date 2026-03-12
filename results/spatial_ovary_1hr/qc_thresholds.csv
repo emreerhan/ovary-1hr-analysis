@@ -1,0 +1,5 @@
+parameter,value,rationale
+min_total_counts,50.0,Exclude empty and near-empty beads while retaining low-coverage tissue signal.
+min_genes_by_counts,50.0,Require modest transcript complexity to reduce background beads.
+max_pct_counts_mt,10.0,Trim damaged or stressed beads after low-complexity filtering.
+upper_count_filter,,No upper cutoff applied because high-density tissue regions may have legitimately large libraries.

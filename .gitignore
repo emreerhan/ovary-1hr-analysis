@@ -1,0 +1,5 @@
+/data/
+/results/**/*.h5ad
+/results/**/*.h5mu
+/results/**/*.loom
+**/.ipynb_checkpoints/
