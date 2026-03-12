@@ -2,4 +2,5 @@
 /results/**/*.h5ad
 /results/**/*.h5mu
 /results/**/*.loom
+/results/*
 **/.ipynb_checkpoints/
