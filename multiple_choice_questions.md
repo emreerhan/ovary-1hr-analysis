@@ -1,6 +1,6 @@
 ### Stage 1: Quality Control
 
-After quality control, what biological tissue pattern should still be visible in this 1 h hCG ovary section?
+After quality control, which biological pattern should still be present in this ovary section?
 
 A) A contiguous ovary section containing follicle-associated beads and surrounding stromal/mesenchymal beads
 
@@ -14,51 +14,51 @@ D) Only the densest follicles, with the surrounding ovary intentionally excluded
 
 ### Stage 2: Normalization
 
-After normalization, which biological comparison becomes most interpretable in this 1 h hCG sample?
+After normalization, which biological contrast should remain stronger than differences among nearby granulosa-rich regions?
 
-A) Whether follicle-associated granulosa regions and surrounding mesenchymal/theca-rich regions differ in expression program rather than just bead coverage
+A) The contrast between follicle-associated granulosa regions and surrounding mesenchymal/theca-associated regions
 
-B) The exact absolute transcript copy number in each bead
+B) The exact absolute transcript copy number of each bead
 
-C) Whether dense follicles should be treated as biologically irrelevant
+C) The contrast between two adjacent beads within the same local granulosa domain only
 
-D) Whether all ovarian compartments have the same transcript abundance once scaled
+D) The contrast between slide-center and slide-edge position regardless of tissue identity
 
 **Correct answer: A**
 
 ### Stage 3: Feature Selection
 
-Which biology should the selected variable genes primarily capture in this dataset?
+Which source of variation should dominate the selected feature set in this dataset?
 
-A) Genes that distinguish periovulatory granulosa states from mesenchymal/theca-associated programs in the 1 h hCG ovary
+A) Genes that distinguish granulosa-rich follicle domains from mesenchymal/theca-associated domains
 
-B) Genes shared uniformly across the section regardless of follicle state
+B) Genes shared uniformly across almost all beads
 
-C) Genes marking mainly off-tissue background and slide-edge artifacts
+C) Genes that mainly reflect spatial edge artifacts and background signal
 
-D) Genes that make oocytes the dominant component of the section
+D) Genes that make rare oocyte-associated signal the dominant organizing feature
 
 **Correct answer: A**
 
 ### Stage 4: Dimensionality Reduction
 
-After dimensionality reduction, what broad biological organization should emerge from this 1 h hCG ovary section?
+After dimensionality reduction, which separation should be more robust than any split among granulosa-rich regions alone?
 
-A) Follicle-associated granulosa territories separating from surrounding mesenchymal/theca-associated territories
+A) Separation between follicle-associated granulosa territories and mesenchymal/theca-associated territories
 
-B) A map dominated mainly by rare immune and endothelial populations
+B) Separation between two granulosa-rich regions with similar follicle-wall identity
 
-C) Complete mixing of follicle wall, oocyte-adjacent, and stromal regions because they are all from one ovary
+C) Separation between nearby beads only because they come from different follicles
 
-D) A layout determined mainly by slide geometry instead of ovarian compartment identity
+D) Separation driven mainly by slide geometry rather than ovarian compartment identity
 
 **Correct answer: A**
 
 ### Stage 5: Unsupervised Clustering
 
-What main biological subdivision should clustering recover in this sample?
+Across reasonable clustering settings, which biological conclusion should remain stable in this sample?
 
-A) Multiple periovulatory follicle-wall granulosa domains together with distinct mesenchymal/theca-associated domains and a small low-information remainder
+A) The section contains several granulosa-biased domains together with mesenchymal/theca-associated domains and a smaller low-information remainder
 
 B) A perfectly balanced atlas in which all ovarian cell types are equally represented
 
@@ -70,7 +70,7 @@ D) Only oocyte-containing domains, because the section is expected to be oocyte 
 
 ### Stage 6: Marker-Based Cell Typing
 
-Which high-level interpretation is best supported by marker-based annotation in this 1 h hCG section?
+Which annotation pattern is most strongly supported by the marker-based cell typing?
 
 A) The section is dominated by granulosa states plus mesenchymal/theca-associated domains, including an oocyte-adjacent granulosa state and a steroidogenic theca-like mesenchymal state
 
@@ -84,9 +84,9 @@ D) The low-information clusters are confidently distinct oocyte states
 
 ### Stage 7: Differential Expression
 
-Which paper-linked biological conclusion is most strongly reinforced by the differential expression contrasts in this 1 h hCG sample?
+Which biological conclusion is most strongly reinforced by the differential expression contrasts in this sample?
 
-A) Early after hCG, granulosa and mesenchymal/theca-associated programs are already distinct, and one mesenchymal domain shows a stronger steroidogenic response than generic stroma
+A) Granulosa and mesenchymal/theca-associated programs are distinct, and one mesenchymal domain shows a stronger steroidogenic signature than generic stroma
 
 B) All granulosa clusters are transcriptionally indistinguishable
 
