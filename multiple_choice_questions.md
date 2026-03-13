@@ -1,78 +1,78 @@
 ### Stage 1: Quality Control
 
-After quality control, what biological signal is the analysis primarily trying to retain in this 1 hr ovary section?
+After quality control, what biological tissue pattern should still be visible in this 1 h hCG ovary section?
 
-A) Off-tissue and background beads around the slide perimeter
+A) A contiguous ovary section containing follicle-associated beads and surrounding stromal/mesenchymal beads
 
-B) Tissue-associated ovarian beads that define the true section footprint
+B) Mostly empty and perimeter beads that define the slide outline better than the tissue
 
-C) Only the highest-count beads from the densest follicles
+C) Only rare oocyte-centered beads, with most follicle wall signal removed
 
-D) A small immune-enriched subset of the section
+D) Only the densest follicles, with the surrounding ovary intentionally excluded
 
-**Correct answer: B**
+**Correct answer: A**
 
 ### Stage 2: Normalization
 
-After normalization, what biological comparison becomes the main goal across retained beads in this ovary sample?
+After normalization, which biological comparison becomes most interpretable in this 1 h hCG sample?
 
-A) Compare relative expression programs across ovarian compartments without letting library size dominate
+A) Whether follicle-associated granulosa regions and surrounding mesenchymal/theca-rich regions differ in expression program rather than just bead coverage
 
-B) Recover absolute transcript counts for each follicle
+B) The exact absolute transcript copy number in each bead
 
-C) Remove all biology linked to tissue density
+C) Whether dense follicles should be treated as biologically irrelevant
 
-D) Separate technical replicates by sequencing depth
+D) Whether all ovarian compartments have the same transcript abundance once scaled
 
 **Correct answer: A**
 
 ### Stage 3: Feature Selection
 
-Which source of biology is the selected feature set primarily trying to preserve in this dataset?
+Which biology should the selected variable genes primarily capture in this dataset?
 
-A) Differences among ovarian compartments and states, such as granulosa versus mesenchymal programs
+A) Genes that distinguish periovulatory granulosa states from mesenchymal/theca-associated programs in the 1 h hCG ovary
 
-B) Mitochondrial and ribosomal load as the main biological axis
+B) Genes shared uniformly across the section regardless of follicle state
 
-C) Hemoglobin contamination as the dominant source of variation
+C) Genes marking mainly off-tissue background and slide-edge artifacts
 
-D) Spatial edge effects instead of tissue identity
+D) Genes that make oocytes the dominant component of the section
 
 **Correct answer: A**
 
 ### Stage 4: Dimensionality Reduction
 
-After dimensionality reduction, which interpretation best matches the main structure revealed in this ovary section?
+After dimensionality reduction, what broad biological organization should emerge from this 1 h hCG ovary section?
 
-A) The embedding is dominated entirely by noise and shows no tissue organization
+A) Follicle-associated granulosa territories separating from surrounding mesenchymal/theca-associated territories
 
-B) The main biological structure reflects follicle-associated and stromal organization, even though the first axis still carries residual depth effects
+B) A map dominated mainly by rare immune and endothelial populations
 
-C) The major axes isolate only off-tissue beads
+C) Complete mixing of follicle wall, oocyte-adjacent, and stromal regions because they are all from one ovary
 
-D) Endothelial and immune compartments dominate the embedding
+D) A layout determined mainly by slide geometry instead of ovarian compartment identity
 
-**Correct answer: B**
+**Correct answer: A**
 
 ### Stage 5: Unsupervised Clustering
 
-Biologically, what did unsupervised clustering primarily recover in this sample?
+What main biological subdivision should clustering recover in this sample?
 
-A) Seven spatial domains dominated by granulosa and mesenchymal territories, including lower-information granulosa-biased domains
+A) Multiple periovulatory follicle-wall granulosa domains together with distinct mesenchymal/theca-associated domains and a small low-information remainder
 
-B) A balanced atlas of all ovarian cell types with equal representation
+B) A perfectly balanced atlas in which all ovarian cell types are equally represented
 
-C) Mostly technical batches rather than tissue structure
+C) Primarily technical groups driven by sequencing depth rather than tissue biology
 
-D) Only oocyte-containing follicle cores
+D) Only oocyte-containing domains, because the section is expected to be oocyte dominated
 
 **Correct answer: A**
 
 ### Stage 6: Marker-Based Cell Typing
 
-Which high-level interpretation is best supported by marker-based annotation of the 7 clusters?
+Which high-level interpretation is best supported by marker-based annotation in this 1 h hCG section?
 
-A) The section is dominated by granulosa and mesenchymal compartments, with an oocyte-adjacent granulosa state and a steroidogenic/theca-like mesenchymal state
+A) The section is dominated by granulosa states plus mesenchymal/theca-associated domains, including an oocyte-adjacent granulosa state and a steroidogenic theca-like mesenchymal state
 
 B) The section is dominated by immune and endothelial populations
 
@@ -84,9 +84,9 @@ D) The low-information clusters are confidently distinct oocyte states
 
 ### Stage 7: Differential Expression
 
-Which biological conclusion is most strongly reinforced by the Stage 7 differential expression contrasts?
+Which paper-linked biological conclusion is most strongly reinforced by the differential expression contrasts in this 1 h hCG sample?
 
-A) Broad granulosa and mesenchymal programs are distinct, and cluster 6 carries a steroidogenic/theca-like signature rather than a generic stromal profile
+A) Early after hCG, granulosa and mesenchymal/theca-associated programs are already distinct, and one mesenchymal domain shows a stronger steroidogenic response than generic stroma
 
 B) All granulosa clusters are transcriptionally indistinguishable
 
